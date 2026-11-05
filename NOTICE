@@ -4,6 +4,9 @@ each under its own license (full texts in LICENSES/ and, for embedded libraries,
   Fruits Delight 1.2.14 (fleet port.2) — Minecraft-LightLand, LGPL-2.1
     embedded via jar-in-jar, unmodified: Registrate (MPL-2.0), L2Core, L2Serial (LGPL-2.1);
     L2Harvester (LGPL-2.1, fleet port)
-Sources of the fleet ports: https://github.com/MehanikTMYT/FruitsDelight, https://github.com/MehanikTMYT/L2Harvester (branch fleet/26.1.2).
+  Ocean's Delight 1.0.4 (fleet port.1) — Scouter456, MIT
+    one texture (tray_pie_leftover.png) copied from Farmer's Delight 1.2.11 (MIT)
+Sources of the fleet ports: https://github.com/MehanikTMYT/FruitsDelight, https://github.com/MehanikTMYT/L2Harvester (branch fleet/26.1.2),
+https://github.com/Scouter456/Oceans_Delight (branch oceans_delight_1.21_neoforge, base 70fe769) — port notes: forks/worktrees/oceans-delight-26.1.2/PORT_NOTES.md
 Not included: Cultural Delights (All Rights Reserved; needs the author's permission).
 Never install the standalone jars of the mods above together with this jar (NeoForge refuses duplicate mod ids).
