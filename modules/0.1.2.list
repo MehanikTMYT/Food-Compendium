@@ -1,0 +1,10 @@
+# Food Compendium 0.1.2 — module jars, relative to /root/home/forks. Mod ids are kept (merge-modjars.py).
+# Fruits Delight keeps its jar-in-jar libraries (Registrate, L2Core, L2Serial, L2Harvester) nested.
+# 0.1.1 adds Ocean's Delight 1.0.4 (26.1.2 port.1) — see worktrees/oceans-delight-26.1.2/PORT_NOTES.md.
+# Fruits jar canonical path (its build/libs was pruned): pack-libs/fruits/, SHA256 33ddf7ee…f1ba2a.
+# 0.1.2 adds End's Delight 2.6.1 (26.1.2-port.1) — worktrees/ends-delight-26.1.2.
+# Not included: Cultural Delights (All Rights Reserved, no permission).
+pack-libs/fd/farmersdelight-1.3.3-fix7-26.1.2.jar
+pack-libs/fruits/fruitsdelight-1.2.14-26.1.2-port.2.jar
+worktrees/oceans-delight-26.1.2/build/libs/oceansdelight-1.0.4-26.1.2-port.1.jar
+worktrees/ends-delight-26.1.2/build/libs/ends_delight-2.6.1+neoforge.26.1.2-port.1.jar
